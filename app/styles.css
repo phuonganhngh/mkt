@@ -904,3 +904,13 @@ html[lang="en"] .website-role-duty-copy {
   height: 40.8px;
   flex: 0 0 32.3px;
 }
+
+/* Approved compact typography for the Home insights framework. */
+.insights-steps .insights-number { font: 400 13px/1.5 var(--ui); }
+.insights-steps h3 { font: 600 15px/1.5 var(--heading); }
+.insights-steps p { font: 400 14px/1.5 var(--ui); }
+@media (max-width: 720px) {
+  .insights-steps .insights-number { font-size: 12px; }
+  .insights-steps h3 { font-size: 14px; }
+  .insights-steps p { font-size: 13px; }
+}
