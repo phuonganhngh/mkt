@@ -907,10 +907,8 @@ html[lang="en"] .website-role-duty-copy {
 
 /* Approved compact typography for the Home insights framework. */
 .insights-steps .insights-number { font: 400 13px/1.5 var(--ui); }
-.insights-steps h3 { font: 600 15px/1.5 var(--heading); }
-.insights-steps p { font: 400 14px/1.5 var(--ui); }
+.insights-steps h3 { font: 500 .875rem/1.55 var(--ui); letter-spacing: 0; }
+.insights-steps p { font: 400 .875rem/1.65 var(--ui); }
 @media (max-width: 720px) {
   .insights-steps .insights-number { font-size: 12px; }
-  .insights-steps h3 { font-size: 14px; }
-  .insights-steps p { font-size: 13px; }
 }
